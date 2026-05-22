@@ -2,7 +2,7 @@ import { Check, Clock, Plus, RotateCcw, Trash2 } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import './App.css';
 
-const API_URL = 'http://127.0.0.1:8000/api/tasks/';
+const API_URL = 'https://imxris.pythonanywhere.com/api/tasks/';
 
 function App() {
   const [tasks, setTasks] = useState([]);
