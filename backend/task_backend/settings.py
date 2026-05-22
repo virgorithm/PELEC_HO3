@@ -7,7 +7,7 @@ SECRET_KEY = 'replace-this-secret-key-before-production'
 
 DEBUG = True
 
-ALLOWED_HOSTS = ['127.0.0.1', 'localhost']
+ALLOWED_HOSTS = ['127.0.0.1', 'localhost', 'imxris.pythonanywhere.com']
 
 INSTALLED_APPS = [
     'django.contrib.admin',
